@@ -1,0 +1,35 @@
+.not-found-container {
+  min-height: 100vh;
+  background: #f5f7fb;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.not-found-code {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.not-found-text {
+  margin-top: 12px;
+  margin-bottom: 20px;
+
+  font-size: 22px;
+  color: #334155;
+}
+
+.not-found-link {
+  color: #6366f1;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.not-found-link:hover {
+  text-decoration: underline;
+}
